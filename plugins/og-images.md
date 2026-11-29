@@ -61,8 +61,15 @@ so make sure you have SSX configured correctly in `tsconfig.json`:
 ```json {title="tsconfig.json"}
 {
   "compilerOptions": {
+    "moduleResolution": "NodeNext",
+    "module": "NodeNext",
     "jsx": "react-jsx",
-    "jsxImportSource": "@lumeland/ssx"
+    "jsxImportSource": "@lumeland/ssx",
+    "allowJs": true,
+    "allowImportingTsExtensions": true,
+    "rewriteRelativeImportExtensions": true,
+    "erasableSyntaxOnly": true,
+    "noEmit": true
   }
 }
 ```

@@ -15,10 +15,12 @@ core features and plugins. The file `tsconfig.json` is similar to this.
     "module": "NodeNext",
     "jsx": "react-jsx",
     "jsxImportSource": "@lumeland/ssx",
+    "allowJs": true,
     "allowImportingTsExtensions": true,
     "rewriteRelativeImportExtensions": true,
     "erasableSyntaxOnly": true,
-  },
+    "noEmit": true
+  }
 }
 ```
 
