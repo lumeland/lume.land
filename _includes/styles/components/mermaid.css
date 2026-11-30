@@ -1,23 +1,16 @@
-pre:has(.pele) {
+div:has(> svg.pele) {
   background: var(--color-background-1);
   padding: 0 0.3em;
+  margin: 1em 0;
   border-radius: var(--border-radius-small);
   border: solid 1px var(--color-background-2);
-  margin: 0 0.2em;
   padding: 1rem;
   color: var(--color-foreground-1);
   overflow-x: auto;
   scrollbar-width: thin;
-  scrollbar-color: var(--color-foreground-1) var(--color-background);
+  scrollbar-color: var(--color-foreground-1) var(--color-background-1);
 }
-div:has(.pele) {
-  margin: 0 0.2em;
-  padding: 1rem;
-  overflow-x: auto;
-  scrollbar-width: thin;
-  scrollbar-color: var(--color-foreground-1) var(--color-background);
-}
-.pele {
+svg.pele {
   display: block;
   max-width: none !important;
 

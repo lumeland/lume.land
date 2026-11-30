@@ -53,7 +53,7 @@ export { people };
 Any file named `_data.*` is loaded and its content is accessible by all pages in
 the same directory or subdirectory.
 
-```{.pele}
+<div class="pele">
 treeView-beta
 src/
 ├── _data.yaml :::highlight      ## -> Data shared with all pages
@@ -66,7 +66,7 @@ src/
         └── _data.json :::highlight  ## -> Shared with pages in this folder and nested
         └── example1.md
         └── example2.md
-```
+</div>
 
 As you can see, the shared data is propagated through the directory structure. A
 typical use case is to store variables that are common to all pages in the same
@@ -79,7 +79,7 @@ file, the data is stored in several files inside that directory. The _basename_
 of each file determines the variable name used to access the data. Let's see an
 example:
 
-```{.pele}
+<div class="pele">
 treeView-beta
 _data/
     └── users.json ## -> users
@@ -87,7 +87,7 @@ _data/
         └── one.js ## -> documents.one
         └── two.js ## -> documents.two
         └── three.js ## -> documents.three
-```
+</div>
 
 In this example, the data stored in the file `_data/users.json` can be accessed
 via `users` variable and documents via `documents.one`, `documents.two` and

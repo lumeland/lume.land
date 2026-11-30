@@ -9,7 +9,7 @@ Themes are pre-made websites that you can use with your data. Technically, a the
 
 Let say we have a simple site with the following file structure:
 
-```{.pele}
+<div class="pele">
 treeView-beta
 my-site/
 ├── _config.ts
@@ -19,7 +19,7 @@ my-site/
     └── style.css
     └── _includes/
         └── layout.vto
-```
+</div>
 
 The site contains a `_data.yml` file with the global data, a single page (`index.md`) and a layout (`_includes/layout.vto`) used to render the pages. It has also a CSS file to apply styles.
 

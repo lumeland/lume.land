@@ -27,10 +27,10 @@ categories:
   extract:
     title: Data extractors
     description: To extract data automatically that you can use in your pages.
-  # viz:
-  #   title: Data Viz
-  #   description: Plugins to generate charts for data visualization
-  #   external:
+  viz:
+    title: Data Viz
+    description: Plugins to generate charts for data visualization
+    external:
       # - name: OI Lume Viz
       #   description: Lume Plugin that enables charting
       #   url: https://open-innovations.github.io/oi-lume-viz/
