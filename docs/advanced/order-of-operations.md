@@ -3,8 +3,6 @@ title: Order of operations
 description: What does Lume do to build your site?
 ---
 
-<div>
-
 <div class="pele">
 flowchart LR
   subgraph Loading
@@ -47,8 +45,6 @@ flowchart LR
   NormalPage --> Process
   Process --> Save
   StaticFiles --> Save
-</div>
-
 </div>
 
 This is a high-level description of how Lume builds your site. When you run

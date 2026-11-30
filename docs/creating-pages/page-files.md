@@ -47,7 +47,6 @@ src/
 └── documentation/
     └── doc1.md     ## -> documentation/doc1.html
     └── doc2.md     ## -> documentation/doc2.html
-```
 </div>
 
 ### 404.html
