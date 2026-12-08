@@ -121,22 +121,16 @@ patterns. For example, to download only the CSS files from the `^8.0` version:
 site.add("npm:normalize.css@^8.0/**/*.css", "/styles/normalize");
 ```
 
+### NPM packages installed localy
+
 If your files are from an NPM package installed locally, you can use the file URL (note that you don't need the `npm:` prefix):
 
 ```js
 // Get the file:// url of the package
 const normalizeUrl = import.meta.resolve("normalize.css");
 
-// Add the file to your site
+// Add the file to the site
 site.add(normalizeUrl, "/styles/normalize");
-```
-
-### NPM packages installed localy
-
-To add files from NPM packages installed locally, use the `file:` url:
-
-```js
-site.add(import.meta.resolve("normalize.css"), "/styles/styles.css");
 ```
 
 In this example, `import.meta.resolve()` returns the full path of the `normalize.css` package inside the `node_modules` folder.
