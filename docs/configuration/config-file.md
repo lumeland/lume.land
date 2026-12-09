@@ -216,9 +216,7 @@ const site = lume({
 
 ### middlewares
 
-Use this option to add middlewares to the local web server. There are some
-common utilities available at `lume/middlewares/*`, but you can create custom
-middlewares easily. More info in the
+Use this option to add middlewares to the local web server. More info in the
 [Server documentation](../core/16.server.md#middleware).
 
 ```ts
