@@ -116,8 +116,8 @@ example in Vento:
 
 ### Change the initial URL
 
-If you want to start your menu from a specific page, just include it's url in
-the first argument:
+If you want to start your menu from a specific page, just include its url in the
+first argument:
 
 ```js
 nav.menu("/articles/");

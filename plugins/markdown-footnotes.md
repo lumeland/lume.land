@@ -6,7 +6,7 @@ category: navigation
 
 ## Description
 
-Plugin to collect all [footnotes](https://markdownformatting.com/footnotes) and save them in the `footnotes` key of the page data, allowing to render them in the layouts.
+Plugin to collect all [footnotes](https://markdownformatting.com/footnotes) and save them in the `footnotes` key of the page data, allowing you to render them in the layouts.
 
 Note that this plugin only works combined with the default [`markdown`](./markdown.md) plugin which uses `markdown-it` under the hood. If you use a different library to render markdown, like [`remark`](./remark.md), this library won't work.
 
@@ -29,15 +29,15 @@ And the footnotes are stored in the `footnotes` variable with the following synt
 
 ```ts
 interface Footnote {
-  id: string; /* Unique id of the foonote */
+  id: string; /* Unique id of the footnote */
   label?: string; /* Visible label */
   content?: string; /* Footnote content in HTML */
-  refIds?: string[]; /* The ids of all references found in the text to this foonote */
+  refIds?: string[]; /* The ids of all references found in the text to this footnote */
   refId?: string; /* The first id of the references */
 }
 ```
 
-You can use this value to render the foonotes in the page's layout. For example:
+You can use this value to render the footnotes in the page's layout. For example:
 
 ```vto
 {{ if footnotes.length }}

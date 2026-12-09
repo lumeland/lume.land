@@ -13,8 +13,9 @@ the standard format for ebooks. Specifically, it's responsible for:
   manifest files.
 - Creating the `toc.ncx` file with the book structure (using the
   [nav plugin](https://lume.land/plugins/nav/) under the hood).
-- Converting the code and change the extension of all `.html` pages to `.xhtml`.
-- Compressing all files and create the `book.epub` file in the `dest` folder.
+- Converting the code and changing the extension of all `.html` pages to
+  `.xhtml`.
+- Compressing all files and creating the `book.epub` file in the `dest` folder.
 
 ## Installation
 

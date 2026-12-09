@@ -8,7 +8,7 @@ oldUrl: /plugins/slugify_urls/
 ## Description
 
 The `slugify_urls` plugin converts all URLs in your pages and files by removing
-or replacing potentially conflicting characteres like accents, spaces, etc.
+or replacing potentially conflicting characters like accents, spaces, etc.
 
 Once enabled, the output paths are **automatically slugified:** the spaces are
 replaced with `-`, characters like `ñ` or `á` are replaced by ASCII equivalents
@@ -78,8 +78,8 @@ site.use(slugifyUrls({
 
 ### Transliteration
 
-You can configure transliteration libraries to convert characteres from
-languages like Chinesse, Japanesse, Korean, etc to ASCII:
+You can configure transliteration libraries to convert characters from languages
+like Chinese, Japanese, Korean, etc to ASCII:
 
 ```js
 import unidecode from "unidecode";
@@ -87,8 +87,8 @@ import jaconv from "jaconv";
 
 site.use(slugifyUrls({
   transliterate: {
-    zh: unidecode, // transliteration for Chinesse
-    ja: jaconv.toHebon, // transliteration for Japanesse
+    zh: unidecode, // transliteration for Chinese
+    ja: jaconv.toHebon, // transliteration for Japanese
   },
 }));
 ```

@@ -12,7 +12,7 @@ Middleware to protect the access to the site with
 
 ## Installation
 
-This middeware must be used with the
+This middleware must be used with the
 [Lume's HTTP Server](../docs/core/16.server.md):
 
 ```ts

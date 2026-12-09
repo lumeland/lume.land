@@ -131,7 +131,7 @@ const normalizeUrl = import.meta.resolve("normalize.css");
 site.add(normalizeUrl, "/styles/normalize");
 ```
 
-### NPM packages installed localy
+### NPM packages installed locally
 
 To add files from NPM packages installed locally, use the `file:` url:
 

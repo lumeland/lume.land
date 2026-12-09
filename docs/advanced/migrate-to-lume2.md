@@ -95,7 +95,7 @@ export const url = (page) => page.data.url.replace("/foo/", "/");
 
 ### 404 pages
 
-Pretty URLs no longer ouputs `/404/index.html`:
+Pretty URLs no longer outputs `/404/index.html`:
 
 ```bash
 # Lume 1
@@ -105,7 +105,7 @@ Pretty URLs no longer ouputs `/404/index.html`:
 /404.md  => /404.html
 ```
 
-To revert this, use the `url` variable in the frontmater.
+To revert this, use the `url` variable in the frontmatter.
 
 ### Automatic extension detection
 
@@ -120,7 +120,7 @@ default all pages are exported as HTML:
 /styles.css.md  => /styles.css/index.html
 ```
 
-Use the `url` variable in the page's frontmater to assign other extension.
+Use the `url` variable in the page's frontmatter to assign other extension.
 
 ## Removed flags
 

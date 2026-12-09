@@ -78,7 +78,7 @@ is converted to
 <h2 tabindex="-1" id="first-title"><a href="#first-title">First title</a></h2>
 ```
 
-Use the `anchor` option to pass function to generate the anchor in a different
+Use the `anchor` option to pass a function to generate the anchor in a different
 way. The plugin has two predefined functions: `headerLink` (the default
 function) and `linkInsideHeader`. To use it:
 

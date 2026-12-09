@@ -14,7 +14,7 @@ generating the CSS code needed.
 
 ## Installation
 
-Import this plugin in your `_config.ts` file to use it:.
+Import this plugin in your `_config.ts` file to use it:
 
 ```js
 import lume from "@lumeland/lume";

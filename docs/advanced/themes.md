@@ -7,7 +7,7 @@ Themes are pre-made websites that you can use with your data. Technically, a the
 
 ## Example
 
-Let say we have a simple site with the following file structure:
+Let's say we have a simple site with the following file structure:
 
 <div class="pele">
 treeView-beta
@@ -135,7 +135,7 @@ To publish the theme on NPM, we need to create a package.json file with the main
 }
 ```
 
-In this example, the main file is the `mod.ts` file containing the theme's code. This works fine for local, but since [Node doesn't support TypeScript files](https://nodejs.org/docs/latest-v26.x/api/typescript.html#type-stripping-in-dependencies) from NPM dependencies, you may need to compile it to JavaScript before publishing or just create the file in JavaScript from the begining. Note that only this file must be in JavaScript, the other files in the `src` folder don't have to.
+In this example, the main file is the `mod.ts` file containing the theme's code. This works fine for local, but since [Node doesn't support TypeScript files](https://nodejs.org/docs/latest-v26.x/api/typescript.html#type-stripping-in-dependencies) from NPM dependencies, you may need to compile it to JavaScript before publishing or just create the file in JavaScript from the beginning. Note that only this file must be in JavaScript, the other files in the `src` folder don't have to.
 
 ### Testing themes
 

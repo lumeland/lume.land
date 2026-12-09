@@ -30,7 +30,7 @@ export default site;
 PostCSS has [postcss_autoprefixer](https://autoprefixer.github.io/) plugin
 enabled by default to add automatically the vendor prefixes.
 
-Use the property `plugins` add more plugins. For example, to use the
+Use the property `plugins` to add more plugins. For example, to use the
 [postcss-nesting](https://www.npmjs.com/package/postcss-nesting) plugin:
 
 ```js
@@ -84,4 +84,4 @@ the template engines. For example:
 
 You can use the
 [Postcss extension for VS Code](https://marketplace.visualstudio.com/items?itemName=cpylua.language-postcss)
-for syntax highlight.
+for syntax highlighting.

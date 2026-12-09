@@ -7,7 +7,7 @@ oldUrl: /plugins/check_urls/
 
 ## Description
 
-This plugin check your internal (and optionally external) links in your website
+This plugin checks your internal (and optionally external) links in your website
 and warns when a broken link is found.
 
 ## Installation
@@ -59,7 +59,7 @@ site.use(checkUrls({
 
 > [!warning]
 >
-> This option can make the build slower, specially if you have many external
+> This option can make the build slower, especially if you have many external
 > links, so probably it's a good idea to enable it only occasionally.
 
 ## Output
@@ -85,4 +85,4 @@ site.use(checkUrls({
 
 The `brokenLinks` argument is of type `Map<string, Set<string>>`: the map keys
 are the broken links found, and the `Set<string>` the pages where every broken
-link has found.
+link was found.

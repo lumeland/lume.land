@@ -8,7 +8,7 @@ category: template
 ## Description
 
 [Nunjucks](https://mozilla.github.io/nunjucks/) is a powerful template language
-created by Mozilla and inspired by **ninja2**. This plugin allows you to use it
+created by Mozilla and inspired by **Jinja2**. This plugin allows you to use it
 to create pages and layouts.
 
 ## Installation
@@ -69,7 +69,7 @@ data:
 ---
 
 <!-- Render a string -->
-<div>{{ text | njk(data) | safe }}<div>
+<div>{{ text | njk(data) | safe }}</div>
 ```
 
 ### await
@@ -116,7 +116,7 @@ It's possible to pass additional properties:
 
 You can use the
 [Nunjucks extension for VS Code](https://marketplace.visualstudio.com/items?itemName=ronnidc.nunjucks)
-for syntax highlight and some useful snippets.
+for syntax highlighting and some useful snippets.
 
 ## Async mode
 

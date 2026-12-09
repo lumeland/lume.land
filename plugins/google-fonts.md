@@ -65,7 +65,7 @@ CSS code.
 
 This plugin uses the global
 [`fontsFolder`](../docs/configuration/config-file.md#fontsfolder) and
-[`cssFile`](../docs/configuration/config-file.md#cssfile) options to ouput the
+[`cssFile`](../docs/configuration/config-file.md#cssfile) options to output the
 code. But you can configure a different location:
 
 ```js

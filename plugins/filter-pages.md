@@ -7,7 +7,7 @@ oldUrl: /plugins/filter_pages/
 
 ## Description
 
-This plugin allows to filter the pages of your site using a callback.
+This plugin allows filtering the pages of your site using a callback.
 
 ## Installation
 

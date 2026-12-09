@@ -6,7 +6,7 @@ category: 'viz'
 
 ## Description
 
-This plugin render mermaid diagrams using [Pele](https://pele.run/). You only need to wrap the source code in an element with the `pele` class. For example:
+This plugin renders mermaid diagrams using [Pele](https://pele.run/). You only need to wrap the source code in an element with the `pele` class. For example:
 
 ```html
 <div class="pele">
@@ -48,9 +48,9 @@ export default site;
 
 ## Typography
 
-At build time, Pele uses the hard-coded metrics of the font **Arial** to calculate the text dimmensions and it's not possible to use a custom font with different dimmensions.
+At build time, Pele uses the hard-coded metrics of the font **Arial** to calculate the text dimensions and it's not possible to use a custom font with different dimensions.
 
-To mitigate this limitation, this plugin provides the `monospace` option to configure Pele to calculate the text dimmensions to use a monospace font, which makes everything easier due all characters have the same width:
+To mitigate this limitation, this plugin provides the `monospace` option to configure Pele to calculate the text dimensions to use a monospace font, which makes everything easier because all characters have the same width:
 
 ```js
 site.use(pele({

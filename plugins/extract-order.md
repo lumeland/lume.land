@@ -22,7 +22,7 @@ src/
     2.my-second-article.md  ## /articles/my-second-article/index.html
 </div>
 
-The order can be defined in folders too, which is works great combined with the
+The order can be defined in folders too, which works great combined with the
 [`nav` plugin](./nav.md).
 
 <div class="pele">

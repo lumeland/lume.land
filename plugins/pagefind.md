@@ -95,7 +95,7 @@ export default site;
 We can set explicit content indexing by adding the
 [`data-pagefind-body`](https://pagefind.app/docs/indexing/#removing-pages-from-pagefinds-index)
 attribute. If this attribute is present in an HTML element, only content inside
-that elemement is indexed. Anything else without this attribute will not be
+that element is indexed. Anything else without this attribute will not be
 indexed. As such, the best way to remove pages is by adding `data-pagefind-body`
 to the wrapper element of the content you would like to index.
 

@@ -13,7 +13,7 @@ files:
 - `/apple-touch-icon.png`
 - If the input file is SVG, it's also exported
 
-It also add the `<link>` elements to all HTML pages to configure the favicons
+It also adds the `<link>` elements to all HTML pages to configure the favicons
 properly, following the
 [Definitive edition of "How to Favicon" in 2023](https://dev.to/masakudamatsu/favicon-nightmare-how-to-maintain-sanity-3al7)
 article to give priority to SVG format.

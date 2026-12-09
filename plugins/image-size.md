@@ -7,7 +7,7 @@ oldUrl: /plugins/image_size/
 
 ## Description
 
-This plugin generate the width and height attributes of the images which is
+This plugin generates the width and height attributes of the images which is
 recommended to prevent layout shift.
 
 ## Installation

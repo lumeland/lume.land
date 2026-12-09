@@ -6,7 +6,7 @@ category: icons
 
 ## Description
 
-This plugin register the `icon` filter to download icons from the most popular
+This plugin registers the `icon` filter to download icons from the most popular
 icon libraries on demand.
 
 ## Installation
@@ -79,7 +79,7 @@ To inline the icons in the HTML, you can combine this plugin with the
 
 ## Available libraries
 
-This is a list of all available libraries suported out of the box by the plugin:
+This is a list of all available libraries supported out of the box by the plugin:
 
 | Library                                                                      | Id(s)                                                                                                          |
 | ---------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |

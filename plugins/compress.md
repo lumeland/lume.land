@@ -35,7 +35,7 @@ export default site;
 By default, only some text-based formats like `.html`, `.css`, `.js`, `.svg`,
 `.json`, etc are compressed. Binary files like images or videos are not
 compressed because most of them have their own compression. Use the `extensions`
-option to configure which extensions do you want to compress:
+option to configure which extensions you want to compress:
 
 ```js
 site.use(
@@ -49,7 +49,7 @@ site.use(
 
 Many other web servers have the option to serve precompressed files, for example
 [Caddy](https://caddyserver.com/docs/caddyfile/directives/file_server#precompressed),
-or frameworks like,
+or frameworks like
 [Fastify](https://github.com/fastify/fastify-static?tab=readme-ov-file#precompressed)
 or [Koa](https://github.com/koajs/static?tab=readme-ov-file#options).
 

@@ -8,7 +8,7 @@ In the [previous step](./page-data.md) we learned to define variables in the
 pages that can be used by layouts. This allows reusing the same layout for
 multiple pages with different content.
 
-Let's create another page, you already now how to do it, right? Create the file
+Let's create another page. You already know how to do it, right? Create the file
 `second-page.md` and add a front matter with the `layout` and `title` variables
 and some markdown below:
 

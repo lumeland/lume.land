@@ -79,7 +79,7 @@ and "title" fields:
 {{ /for }}
 ```
 
-By default, sort is ascendening, but this can be changed by appending `=desc` to
+By default, sort is ascending, but this can be changed by appending `=desc` to
 the field name:
 
 ```vento
@@ -176,11 +176,11 @@ You can prepend the `!` character to the operator to negate the condition. For
 example while `menu=true` returns pages whose `menu` variable is `true`,
 `menu!=true` returns pages whose `menu` variable is NOT `true`.
 
-All operators accepts NOT operators. For example `category!^=A` (pages which
-categories that does NOT start with the letter `A`), or `title!*=security`
-(pages whose title does NOT contain the word "security").
+All operators accept NOT operators. For example `category!^=A` (pages whose
+categories do NOT start with the letter `A`), or `title!*=security` (pages whose
+title does NOT contain the word "security").
 
-Alternatively, you can prepend the `!` character at the begining of the
+Alternatively, you can prepend the `!` character at the beginning of the
 condition. For example `!menu=true` is equivalent to `menu!=true`, and
 `!category^=A` is equivalent to `category!^=A`.
 
@@ -259,9 +259,9 @@ any directory. For example:
 
 ## Search files
 
-The function `files()` allows to search any file output file and returns its
-URL. It accepts a regular expression or a string with a glob expression. For
-example, to search all CSS files:
+The function `files()` allows searching any output file and returns its URL. It
+accepts a regular expression or a string with a glob expression. For example, to
+search all CSS files:
 
 ```vento
 <ul>

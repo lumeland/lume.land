@@ -9,7 +9,7 @@ oldUrl: /plugins/reading_info/
 
 This plugin creates the `readingInfo` variable in your pages with some
 interesting info about the page content, like the time to read or the number of
-pages.
+words.
 
 ## Installation
 
