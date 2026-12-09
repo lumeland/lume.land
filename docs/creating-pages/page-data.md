@@ -87,7 +87,7 @@ front matter. The accepted values are:
 ### draft
 
 The draft variable marks this page as a draft, which means it will be ignored in
-the build proccess, unless the environment variable `LUME_DRAFTS` is set to
+the build process, unless the environment variable `LUME_DRAFTS` is set to
 `"true"`.
 
 ### layout

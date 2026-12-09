@@ -6,10 +6,11 @@ order: 1
 
 ## The page file
 
-After setup Lume ([see installation instructions](../overview/installation.md)
-if you don't have the `_config.ts`), the installer automatically creates the
-`index.md` file with some content in
-[Markdown](https://en.wikipedia.org/wiki/Markdown) format, for example:
+After setting up Lume
+([see installation instructions](../overview/installation.md) if you don't have
+the `_config.ts`), the installer automatically creates the `index.md` file with
+some content in [Markdown](https://en.wikipedia.org/wiki/Markdown) format, for
+example:
 
 <lume-code>
 

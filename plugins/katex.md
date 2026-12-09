@@ -44,7 +44,7 @@ export default site;
 
 ## Apply styles
 
-The plugin use the global configuration of
+The plugin uses the global configuration of
 [`cssFile`](../docs/configuration/config-file.md#cssfile) and
 [`fontsFolder`](../docs/configuration/config-file.md#fontsfolder) to download
 the required CSS code and fonts (`/style.css` and `/fonts` by default). Make

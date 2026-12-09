@@ -200,7 +200,7 @@ the generated sitemap will contain the translated versions of the pages.
 ### x-default links
 
 This plugin supports the
-[`x-default` value for unmatches languages](https://developers.google.com/search/docs/specialty/international/localized-versions#xdefault).
+[`x-default` value for unmatched languages](https://developers.google.com/search/docs/specialty/international/localized-versions#xdefault).
 This option is useful when you need to specify a fallback page for users whose
 language settings don't match any of your site's localized version.
 

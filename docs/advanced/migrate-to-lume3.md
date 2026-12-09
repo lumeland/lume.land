@@ -364,7 +364,7 @@ site.use(sitemap({
 
 ### Slugify URLs
 
-This plugin no longer handle unicode characters by default. Use the
+This plugin no longer handles unicode characters by default. Use the
 `transliterate` option to configure it.
 
 ```js

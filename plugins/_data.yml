@@ -7,7 +7,7 @@ categories:
     description: The following plugins are installed by default.
   compress:
     title: Compressors
-    description: Utilities to compress the ouput to other formats.
+    description: Utilities to compress the output to other formats.
   css:
     title: CSS
     description: Generate, transform and optimize the styles of your site.
@@ -83,7 +83,7 @@ categories:
     description: Integrate standards and good practices.
   syntax:
     title: Code syntax
-    description: Plugins to apply code syntas highlight.
+    description: Plugins to apply code syntax highlighting.
     external:
       # - name: Lume Shiki
       #   description: Plugin to use [Shiki](https://shiki.style/) library.

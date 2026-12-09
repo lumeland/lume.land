@@ -51,7 +51,7 @@ yarn serve
 This command initializes a **local web server** and starts **watching the
 changes** of the source files. If you edit any file, Lume will detect this
 change, rebuild the site and refresh your browser automatically. The local
-server use the port `3000` by default but you can change it with the `--port`
+server uses the port `3000` by default but you can change it with the `--port`
 (or `-p`) argument. For example:
 
 <lume-code>
@@ -115,7 +115,7 @@ yarn build --inspect
 
 </lume-code>
 
-The flag `--dry-run` build the site without writting the output in the disk returning an error if the build generated any error, which is useful for CI
+The flag `--dry-run` builds the site without writing the output to the disk, returning an error if the build generated any error, which is useful for CI
 testing:
 
 <lume-code>

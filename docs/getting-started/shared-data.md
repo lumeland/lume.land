@@ -23,7 +23,7 @@ layout: layout.vto
 
 This is a special file containing data shared by all pages in the same directory
 and subdirectories. In this file we have defined the variable `layout` so all
-pages inherit this variable too. We not longer need to repeat the same value in
+pages inherit this variable too. We no longer need to repeat the same value in
 the front matter of all pages, so we can remove it from there.
 
 <lume-code>

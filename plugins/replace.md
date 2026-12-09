@@ -36,16 +36,16 @@ Let's say you want to display always the last version of your library in a
 website:
 
 ```md
-Welcome to MyLibrary 2.3.0. To getting started, run the following command:
+Welcome to MyLibrary 2.3.0. To get started, run the following command:
 
 npm install --global my_library@2.3.0
 ```
 
-Instead of harcoding the version number everywhere in your site (and remember to
-update it after a new version), this plugin allows to use a placeholder:
+Instead of hardcoding the version number everywhere in your site (and remember
+to update it after a new version), this plugin allows to use a placeholder:
 
 ```md
-Welcome to MyLibrary $VERSION. To getting started, run the following command:
+Welcome to MyLibrary $VERSION. To get started, run the following command:
 
 npm install --global my_library@$VERSION
 ```

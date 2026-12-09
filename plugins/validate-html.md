@@ -29,7 +29,7 @@ export default site;
 ## Output
 
 The report is visible in the debug bar but you can use the `output` option to
-export the list of broken links to a JSON file:
+export the list of validation issues to a JSON file:
 
 ```js
 site.use(validateHtml({

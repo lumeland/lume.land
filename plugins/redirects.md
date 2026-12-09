@@ -85,7 +85,7 @@ site.use(redirects({
 
 This package also contains a middleware compatible with the JSON output method.
 
-This middeware must be used with the
+This middleware must be used with the
 [Lume's HTTP Server](../docs/core/16.server.md):
 
 ```js

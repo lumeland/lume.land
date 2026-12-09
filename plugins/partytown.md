@@ -7,8 +7,8 @@ category: dev
 ## Description
 
 [Partytown](https://partytown.qwik.dev/) is a JavaScript library to run third
-party scripts into a web worker. The goal is dedicating the main thread to your
-code, and move other resource-intesive third party scripts, like analytics or
+party scripts in a web worker. The goal is dedicating the main thread to your
+code, and move other resource-intensive third party scripts, like analytics or
 tracking services to a different thread, making the website faster and more
 secure.
 

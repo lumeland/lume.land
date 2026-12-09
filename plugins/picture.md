@@ -171,14 +171,14 @@ want to keep clean.
   <!-- You can override the value for a specific image -->
   <img src="/flowers.jpg" transform-images="avif jpg 600" />
 
-  <!-- This one is not tranformed because the value is empty -->
+  <!-- This one is not transformed because the value is empty -->
   <img src="/flowers.jpg" transform-images="" />
 </div>
 ```
 
 ## Crop images
 
-As of Lume 3.1, is possible to define the heigh of the image, so it will be
+As of Lume 3.1, it is possible to define the height of the image, so it will be
 cropped to this size. For example:
 
 ```html

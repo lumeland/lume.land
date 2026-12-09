@@ -10,7 +10,7 @@ Middleware to set the `Expires` header in the response for better caching.
 
 ## Installation
 
-This middeware must be used with the
+This middleware must be used with the
 [Lume's HTTP Server](../docs/core/16.server.md):
 
 ```ts

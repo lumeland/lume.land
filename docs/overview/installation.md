@@ -30,7 +30,7 @@ yarn create lume@latest
 
 </lume-code>
 
-This command installs Lume and create the following files:
+This command installs Lume and creates the following files:
 
 `_config.ts`
 : [Lume's configuration file](../configuration/config-file.md),
@@ -43,4 +43,4 @@ where you can customize the site build.
 : [TypeScript configuration file](https://www.typescriptlang.org/docs/handbook/tsconfig-json.html) with some configuration required by Lume. Useful to use TypeScript and TSX to build your site.
 
 `index.md`
-: A markdown file with a simple "hello world" that servers as a demonstration.
+: A markdown file with a simple "hello world" that serves as a demonstration.
