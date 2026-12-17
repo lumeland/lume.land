@@ -268,3 +268,13 @@ The response contains the live `https://my-lume-site.deed.page/` URL and a
 token. Send the token as `Authorization: Bearer <token>` to publish updates to
 the same slug. See the [deed.page docs](https://deed.page/docs) for limits and
 larger uploads.
+
+## Gregale
+
+Build the site with `npm run build` in a Node.js container stage and copy
+`_site/` into the web root of a Caddy image. For a custom error page, set
+`url: /404.html` in the page's front matter so Caddy can serve the file with a
+404 status.
+
+See [Deploy Lume on Gregale](https://gregale.dev/articles/deploy-lume-on-gregale)
+for the Dockerfile, Caddy configuration and deployment steps.
