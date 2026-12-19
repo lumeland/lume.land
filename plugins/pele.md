@@ -1,7 +1,7 @@
 ---
 title: Pele
 description: Plugin to render mermaid diagrams at build time using Pele
-category: 'viz'
+category: viz
 ---
 
 ## Description
