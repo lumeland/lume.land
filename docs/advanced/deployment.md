@@ -268,3 +268,20 @@ The response contains the live `https://my-lume-site.deed.page/` URL and a
 token. Send the token as `Authorization: Bearer <token>` to publish updates to
 the same slug. See the [deed.page docs](https://deed.page/docs) for limits and
 larger uploads.
+
+## BrewPage
+
+[BrewPage](https://brewpage.app) hosts temporary copies of a site, which suits
+previews and review links. It doesn't need an account. Build the site, zip the
+`_site` folder and upload it:
+
+```sh
+npm run build
+(cd _site && zip -qr ../site.zip .)
+curl -F "archive=@site.zip" "https://brewpage.app/api/sites?ttl=7"
+```
+
+`ttl` is the number of days the site stays up. The response contains the live
+`link` and an `ownerToken`, which you need to update or delete the site. One
+site can hold up to 200 files and 20 MB; see the
+[BrewPage API docs](https://brewpage.app/api) for the details.
