@@ -277,6 +277,7 @@ previews and review links. It doesn't need an account. Build the site, zip the
 
 ```sh
 npm run build
+rm -f site.zip
 (cd _site && zip -qr ../site.zip .)
 curl -F "archive=@site.zip" "https://brewpage.app/api/sites?ttl=7"
 ```
