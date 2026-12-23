@@ -57,6 +57,9 @@ categories:
       - name: Privatus Analytics
         description: Adds the cookieless [Privatus Analytics](https://privatusanalytics.com) script to every page.
         url: https://github.com/Privatus-Analytics/lume
+      - name: Paymos
+        description: Adds [Paymos](https://paymos.io) hosted crypto checkout widgets, verified stablecoin payment badges, and HMAC-SHA256 webhook middleware to Lume sites.
+        url: https://github.com/Paymos-labs/lume-paymos
   icons:
     title: Icons
     description: Plugins to handle icons.
