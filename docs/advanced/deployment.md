@@ -323,6 +323,9 @@ jobs:
 
 </lume-code>
 
-Create the token in cPanel, in **Security › Manage API Tokens**. This
+Create the token in cPanel, in **Security › Manage API Tokens**. If you don't
+see that page, your hosting company has turned API tokens off: upload the files
+with the File Manager, or with [rsync](#deploy-manually-with-rsync) if your plan
+has SSH. This
 [working example](https://github.com/arabyhost/cpanel-deploy-examples/tree/main/lume)
 also has the `.htaccess` file that makes the server show your `404.html` page.
