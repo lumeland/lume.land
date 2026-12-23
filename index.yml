@@ -326,6 +326,11 @@ support:
       img: /img/avatars/supporters/launchfast.webp
       amount: 1
       recurrent: true
+    - name: Lex Feathers
+      url: https://lexfeathers.ca/
+      img: /img/avatars/supporters/lexfeathers.webp
+      amount: 5
+      recurrent: true
 
   past_title: Lovely past sponsors
   past_sponsors:
