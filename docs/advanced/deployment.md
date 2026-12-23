@@ -286,3 +286,43 @@ curl -F "archive=@site.zip" "https://brewpage.app/api/sites?ttl=7"
 `link` and an `ownerToken`, which you need to update or delete the site. One
 site can hold up to 200 files and 20 MB; see the
 [BrewPage API docs](https://brewpage.app/api) for the details.
+
+## cPanel
+
+Many shared hosting plans, such as those of
+[ArabyHost](https://arabyhost.com/en/hosting/static-sites/), come with cPanel
+and serve the site from the `public_html` folder. Build the site and upload the
+contents of `_site` there with the File Manager, or do it on every push with the
+[cpanel-deploy](https://github.com/arabyhost/cpanel-deploy) GitHub Action:
+
+<lume-code>
+
+```yaml {title=".github/workflows/deploy.yml"}
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm ci && npm run build
+      - uses: arabyhost/cpanel-deploy@v1
+        with:
+          host: server.example.com
+          username: your-cpanel-username
+          token: ${{ secrets.CPANEL_TOKEN }}
+          source: _site
+```
+
+</lume-code>
+
+Create the token in cPanel, in **Security › Manage API Tokens**. This
+[working example](https://github.com/arabyhost/cpanel-deploy-examples/tree/main/lume)
+also has the `.htaccess` file that makes the server show your `404.html` page.
