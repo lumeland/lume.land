@@ -4,6 +4,18 @@ description: Using the command line interface of Lume
 order: 2
 ---
 
+Lume provides the `lume` command that can be run with `npx` or in the scripts of the `package.json` file (the `serve` and `build` scripts).
+
+## Lume CLI
+
+The [`@lumeland/cli`](https://www.npmjs.com/package/@lumeland/cli) package is a tiny utility to run Lume easier.
+- It detects automatically the package manager used (pnpm, yarn or npm).
+- Provides some special flags to set [environment variables](../configuration/env-variables.md).
+- The `lume init` command is equivalent to `npm create lume`.
+- Makes easier to run archetypes. For example `lume create-post` command is equivalent to `npx lume run create-post`.
+
+This package **is not needed** to run Lume, but it can be useful and more convenient for some heavy users. If that's your case, run `npm install @lumeland/cli -g` to install it.
+
 ## Build the site
 
 Run the following to build your website:
@@ -20,6 +32,10 @@ pnpm build
 
 ```sh {title="yarn"}
 yarn build
+```
+
+```sh {title="Lume CLI"}
+lume
 ```
 
 </lume-code>
@@ -46,6 +62,11 @@ pnpm serve
 yarn serve
 ```
 
+```sh {title="Lume CLI"}
+lume serve
+lume -s
+```
+
 </lume-code>
 
 This command initializes a **local web server** and starts **watching the
@@ -68,6 +89,10 @@ pnpm serve --port=8000
 yarn serve --port=8000
 ```
 
+```sh {title="Lume CLI"}
+lume serve --port=800
+```
+
 </lume-code>
 
 To watch changes without starting a local server, use the `--watch` argument:
@@ -84,6 +109,10 @@ pnpm build --watch
 
 ```sh {title="yarn"}
 yarn build --watch
+```
+
+```sh {title="Lume CLI"}
+lume --watch
 ```
 
 </lume-code>
@@ -109,6 +138,10 @@ pnpm build --inspect
 yarn build --inspect
 ```
 
+```sh {title="Lume CLI"}
+lume --inspect
+```
+
 > [!note]
 >
 > Use the keyword [`debugger`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/debugger) to create a breakpoint.
@@ -132,8 +165,32 @@ pnpm build --dry-run
 yarn build --dry-run
 ```
 
+```sh {title="Lume CLI"}
+lume --dry-run
+```
+
 </lume-code>
 
 ## Help
 
-Run `npx lume -h` to show all available commands and options.
+To show all available commands and options:
+
+<lume-code>
+
+```sh {title="npm"}
+npx lume -h
+```
+
+```sh {title="pnpm"}
+pnpm lume -h
+```
+
+```sh {title="yarn"}
+yarn lume -h
+```
+
+```sh {title="Lume CLI"}
+lume -h
+```
+
+</lume-code>
