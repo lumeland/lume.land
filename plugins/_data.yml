@@ -57,6 +57,9 @@ categories:
       - name: Privatus Analytics
         description: Adds the cookieless [Privatus Analytics](https://privatusanalytics.com) script to every page.
         url: https://github.com/Privatus-Analytics/lume
+      - name: Plandalf
+        description: Adds buy buttons, checkouts and deadline timers. Needs a [Plandalf](https://plandalf.com) account.
+        url: https://github.com/plandalf/lume-plugin-plandalf
   icons:
     title: Icons
     description: Plugins to handle icons.
