@@ -60,6 +60,9 @@ categories:
       - name: Plandalf
         description: Adds buy buttons, checkouts and deadline timers. Needs a [Plandalf](https://plandalf.com) account.
         url: https://github.com/plandalf/lume-plugin-plandalf
+      - name: Lomen Analytics
+        description: Adds the cookie-free Lomen Analytics script to every page. Needs a [Lomen](https://lomenanalytics.com/?utm_source=lume&utm_medium=directory&utm_campaign=launch-directories) account.
+        url: https://github.com/MrBananKaka123/lume-lomen
   icons:
     title: Icons
     description: Plugins to handle icons.
