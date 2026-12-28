@@ -60,6 +60,9 @@ categories:
       - name: Plandalf
         description: Adds buy buttons, checkouts and deadline timers. Needs a [Plandalf](https://plandalf.com) account.
         url: https://github.com/plandalf/lume-plugin-plandalf
+      - name: Grades.com Reviews
+        description: Adds review widgets (rating badge, carousel, grid or list of Google reviews and more) as components. Needs a [Grades.com](https://www.grades.com) account.
+        url: https://github.com/smart-sites/lume-grades-reviews
   icons:
     title: Icons
     description: Plugins to handle icons.
