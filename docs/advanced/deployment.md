@@ -329,3 +329,15 @@ with the File Manager, or with [rsync](#deploy-manually-with-rsync) if your plan
 has SSH. This
 [working example](https://github.com/arabyhost/cpanel-deploy-examples/tree/main/lume)
 also has the `.htaccess` file that makes the server show your `404.html` page.
+
+## Statpio
+
+[Statpio](https://statpio.com) hosts static sites. Build the site and drop the
+`_site` folder on [statpio.com/drop](https://statpio.com/drop): it is online for
+30 days without an account. To publish from the terminal or CI, create an API
+key for your website and run:
+
+```sh
+npm run build
+npx statpio deploy _site --key <your-api-key>
+```
