@@ -69,6 +69,10 @@ categories:
   i18n:
     title: Inter&shy;nationalization
     description: Utils to create multilanguage sites.
+    external:
+      - name: UniRate
+        description: Converts and formats prices in other currencies at build time, with `fx` and `money` filters. Needs a free [UniRate API](https://unirateapi.com) key.
+        url: https://github.com/UniRate-API/lume-unirate
   js:
     title: JavaScript
     description: Compile, bundle and optimize your JavaScript.
