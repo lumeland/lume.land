@@ -47,6 +47,9 @@ categories:
       # - name: Lume Readme
       #   description: A Lume plugin that uses `README.md` or specified page as homepage of the website.
       #   url: https://github.com/weakish/lume-readme
+      - name: Before Launch
+        description: Names what is easy to forget before a site goes live. The [LaunchYay check](https://launchyay.com/check) for the pages of a build.
+        url: https://github.com/LaunchYay/lume-before-launch
   fonts:
     title: Fonts
     description: Plugins to work with fonts.
